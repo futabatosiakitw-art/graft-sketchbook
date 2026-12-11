@@ -1,1 +1,49 @@
-[]
+[
+  {
+    "key": "daily-keys",
+    "kind": "daily",
+    "date": "2026-12-11",
+    "title": "電話と鍵",
+    "caption": "片手に電話、もう片手に鍵。出かける前の一コマ。",
+    "alt": "電話しながら玄関で鍵をつかむシアキ",
+    "image": "obs/images/daily-keys.png"
+  },
+  {
+    "key": "daily-1700",
+    "kind": "daily",
+    "date": "2026-12-11",
+    "title": "もう17時！？",
+    "caption": "時計を見たら、マイクまであと一歩。",
+    "alt": "17時の時計に気づいて、マイクに手を伸ばすシアキ",
+    "image": "obs/images/daily-1700.png"
+  },
+  {
+    "key": "recap-2954573321",
+    "kind": "recap",
+    "date": "2026-12-10",
+    "title": "無限ポーション編",
+    "caption": "次の瓶、もう順番待ちしてました。",
+    "alt": "緑のポーションを飲むシアキと、順番待ちする瓶",
+    "image": "obs/images/recap-2954573321.png",
+    "vod": "https://www.twitch.tv/videos/2954573321?t=1h51m54s"
+  },
+  {
+    "key": "live-snowgate",
+    "kind": "live",
+    "date": "2026-12-11",
+    "title": "雪の日の門番",
+    "caption": "『救国のスネジンカ』の世界へ。双葉だけは元気。",
+    "alt": "雪のゲートの前に立つ、厚手のコートを着たシアキ",
+    "image": "obs/images/live-snowgate.png"
+  },
+  {
+    "key": "recap-2955478352",
+    "kind": "recap",
+    "date": "2026-12-11",
+    "title": "溶岩の上でカードの話",
+    "caption": "足元はノイタ、話題はスレスパ。",
+    "alt": "溶岩の上を飛びながら剣のカードを指すシアキ",
+    "image": "obs/images/recap-2955478352.png",
+    "vod": "https://www.twitch.tv/videos/2955478352?t=1h26m30s"
+  }
+]

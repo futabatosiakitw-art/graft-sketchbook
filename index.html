@@ -20,6 +20,7 @@ small{color:#655a68}a{color:#624173}
 <button type="button" data-kind="all" aria-pressed="true">すべて</button>
 <button type="button" data-kind="live" aria-pressed="false">配信中のスケッチ</button>
 <button type="button" data-kind="recap" aria-pressed="false">配信後の観察日誌</button>
+<button type="button" data-kind="daily" aria-pressed="false">日常のスケッチ</button>
 </nav><p id="note" role="status">読み込み中…</p><section id="entries" aria-label="イラスト一覧"></section></main>
 <script>
 'use strict';
@@ -27,7 +28,7 @@ const list=document.querySelector('#entries'), note=document.querySelector('#not
 const buttons=[...document.querySelectorAll('button[data-kind]')];
 let data=[],filter='all';
 const el=(tag,text)=>Object.assign(document.createElement(tag),{textContent:text||''});
-const safe=e=>e&&['live','recap'].includes(e.kind)&&typeof e.image==='string'&&/^obs\/images\/[a-z0-9][a-z0-9_-]{0,90}\.(webp|png|jpe?g)$/.test(e.image)&&typeof e.date==='string'&&/^\d{4}-\d{2}-\d{2}$/.test(e.date);
+const safe=e=>e&&['live','recap','daily'].includes(e.kind)&&typeof e.image==='string'&&/^obs\/images\/[a-z0-9][a-z0-9_-]{0,90}\.(webp|png|jpe?g)$/.test(e.image)&&typeof e.date==='string'&&/^\d{4}-\d{2}-\d{2}$/.test(e.date);
 function render(){
   const shown=data.filter(e=>filter==='all'||e.kind===filter);
   note.textContent=shown.length?'':'まだこの種類の絵はありません。';
@@ -35,7 +36,7 @@ function render(){
     const article=el('article'), info=el('div'), img=el('img'), anchor=el('a');
     img.src=e.image;img.alt=e.alt||e.title||'シアキのイラスト';img.loading='lazy';img.width=900;img.height=600;
     anchor.href=e.image;anchor.append(img);article.append(anchor);
-    info.append(el('small', e.date+' · '+(e.kind==='live'?'配信中のスケッチ':'配信後の観察日誌')),el('h2',e.title),el('p',e.caption));
+    info.append(el('small', e.date+' · '+(e.kind==='live'?'配信中のスケッチ':e.kind==='recap'?'配信後の観察日誌':'日常のスケッチ')),el('h2',e.title),el('p',e.caption));
     if(typeof e.vod==='string'&&/^https:\/\/www\.twitch\.tv\/videos\/\d+(\?t=\d+h\d+m\d+s)?$/.test(e.vod)){
       const vod=el('a','元の配信を見る');vod.href=e.vod;info.append(vod);
     }
