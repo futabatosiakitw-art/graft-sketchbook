@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>グラフトのスケッチ帳</title><style>
+*{box-sizing:border-box}html,body{margin:0;width:100%;height:100%;overflow:hidden;background:transparent;color:#423544;font-family:system-ui,sans-serif}
+main{position:relative;margin:auto;width:100%;height:100%;max-width:150vh;max-height:66.667vw;top:50%;transform:translateY(-50%);display:grid;place-items:center;opacity:0;transition:opacity .45s}
+main[data-ready="true"]{opacity:1}
+img,.demo{position:absolute;inset:0;width:100%;height:100%;border-radius:12px;object-fit:contain;opacity:0;transition:opacity .75s}
+img.on,.demo.on{opacity:1}
+.demo{display:grid;place-items:center;background:#fdf7e9;box-shadow:inset 0 0 0 4px #c6a6c9;font-size:clamp(15px,5vw,34px)}
+.demo[data-second="true"]{background:#eee4f3}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style></head><body><main id="frame"><img id="a" alt=""><img id="b" alt=""><div id="demo" class="demo" hidden></div></main>
+<script>
+'use strict';
+const frame=document.getElementById('frame'), demo=document.getElementById('demo');
+const slots=['a','b'].map(id=>document.getElementById(id));
+let current='', active=0, busy=false;
+const demoMode=new URLSearchParams(location.search).get('demo')==='1';
+function safeImage(ref){
+  if(typeof ref!=='string'||!/^images\/[a-z0-9][a-z0-9_-]{0,90}\.(webp|png|jpe?g)$/.test(ref)) return null;
+  return new URL(ref,location.href).href;
+}
+async function poll(){
+  if(busy)return;
+  busy=true;
+  try{
+    const res=await fetch('./latest.json',{cache:'no-store',credentials:'omit',signal:AbortSignal.timeout(8000)});
+    if(!res.ok)return;
+    const data=await res.json();
+    const url=safeImage(data.image);
+    if(!url||url===current)return;
+    const target=slots[1-active];
+    target.src=url;
+    await target.decode();
+    target.classList.add('on');
+    slots[active].classList.remove('on');
+    active=1-active;
+    current=url;
+    frame.dataset.ready='true';
+  }catch{}finally{busy=false;}
+}
+if(demoMode){
+  let second=false;
+  function preview(){
+    second=!second;demo.dataset.second=String(second);
+    demo.textContent='スケッチ帳・表示テスト '+(second?'1':'2');
+  }
+  demo.hidden=false;demo.classList.add('on');frame.dataset.ready='true';
+  preview();setInterval(preview,2500);
+}else{
+  demo.style.display='none';
+  poll();setInterval(poll,30000);
+  document.addEventListener('visibilitychange',()=>{if(!document.hidden)poll();});
+}
+</script></body></html>

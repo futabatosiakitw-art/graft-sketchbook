@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="ja">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>グラフトのギャラリー</title>
+<style>
+:root{color-scheme:light;background:#fbf7ef;color:#403747;font:16px/1.65 system-ui,sans-serif}
+body{margin:0}main{max-width:960px;margin:auto;padding:48px 20px 80px}
+header{border-bottom:1px solid #e0d5e5;padding:0 0 24px;margin-bottom:26px}
+h1{font-size:clamp(2rem,6vw,3rem);line-height:1.15;margin:0 0 12px;letter-spacing:.04em}
+p{margin:0}.tabs{display:flex;flex-wrap:wrap;gap:7px;margin:0 0 24px}
+button{font:inherit;color:#433348;padding:.35em .85em;background:#fff9f5;border:1px solid #ac92b3;border-radius:99px;cursor:pointer}
+button[aria-pressed=true]{background:#e8dbed;border-color:#634970}#note{color:#655a68} 
+#entries{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(260px,100%),1fr));gap:22px}
+article{overflow:hidden;border:1px solid #e0d5e5;border-radius:14px;background:#fffdfa}
+article img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:contain;background:#f1eae0}
+article div{padding:14px 16px 17px}h2{margin:2px 0 4px;font-size:1.15rem}
+small{color:#655a68}a{color:#624173}
+</style></head><body><main>
+<header><h1>グラフトのギャラリー 🌱</h1><p>バーチャル錬金術師シアキと、人工精霊グラフトの絵日記。</p></header>
+<nav class="tabs" aria-label="絵の種類">
+<button type="button" data-kind="all" aria-pressed="true">すべて</button>
+<button type="button" data-kind="live" aria-pressed="false">配信中のスケッチ</button>
+<button type="button" data-kind="recap" aria-pressed="false">配信後の観察日誌</button>
+</nav><p id="note" role="status">読み込み中…</p><section id="entries" aria-label="イラスト一覧"></section></main>
+<script>
+'use strict';
+const list=document.querySelector('#entries'), note=document.querySelector('#note');
+const buttons=[...document.querySelectorAll('button[data-kind]')];
+let data=[],filter='all';
+const el=(tag,text)=>Object.assign(document.createElement(tag),{textContent:text||''});
+const safe=e=>e&&['live','recap'].includes(e.kind)&&typeof e.image==='string'&&/^obs\/images\/[a-z0-9][a-z0-9_-]{0,90}\.(webp|png|jpe?g)$/.test(e.image)&&typeof e.date==='string'&&/^\d{4}-\d{2}-\d{2}$/.test(e.date);
+function render(){
+  const shown=data.filter(e=>filter==='all'||e.kind===filter);
+  note.textContent=shown.length?'':'まだこの種類の絵はありません。';
+  list.replaceChildren(...shown.map(e=>{
+    const article=el('article'), info=el('div'), img=el('img'), anchor=el('a');
+    img.src=e.image;img.alt=e.alt||e.title||'シアキのイラスト';img.loading='lazy';img.width=900;img.height=600;
+    anchor.href=e.image;anchor.append(img);article.append(anchor);
+    info.append(el('small', e.date+' · '+(e.kind==='live'?'配信中のスケッチ':'配信後の観察日誌')),el('h2',e.title),el('p',e.caption));
+    if(typeof e.vod==='string'&&/^https:\/\/www\.twitch\.tv\/videos\/\d+(\?t=\d+h\d+m\d+s)?$/.test(e.vod)){
+      const vod=el('a','元の配信を見る');vod.href=e.vod;info.append(vod);
+    }
+    article.append(info);return article;
+  }));
+}
+buttons.forEach(b=>b.addEventListener('click',()=>{filter=b.dataset.kind;buttons.forEach(x=>x.setAttribute('aria-pressed',String(x===b)));render();}));
+fetch('./gallery.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw Error();return r.json()}).then(d=>{data=(Array.isArray(d)?d:[]).filter(safe).sort((a,b)=>(b.date+':'+(b.key||'')).localeCompare(a.date+':'+(a.key||'')));render();}).catch(()=>{note.textContent='絵を読み込めませんでした。また少しあとで開いてね。'});
+</script></body></html>
