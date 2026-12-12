@@ -91,5 +91,14 @@
     "caption": "おさしみちゃんへ。ラスボスを前に、トラッパーの手札から一枚。",
     "alt": "カードを構えるおさしみちゃんと、奥に待ち構えるラスボス",
     "image": "obs/images/raid-oasashimi-2955405058.png"
+  },
+  {
+    "key": "daily-stair-mats-20261213",
+    "kind": "daily",
+    "date": "2026-12-13",
+    "title": "十四段ぶんのひと息",
+    "caption": "張り替えた階段のいちばん下が、今日の特等席。",
+    "alt": "新しいチャコール色のマットを敷いた階段の下で、マグを両手で包んでひと息つくシアキ",
+    "image": "obs/images/daily-stair-mats-20261213.png"
   }
 ]
