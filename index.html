@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="ja">
-<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>グラフトのギャラリー</title>
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>グラフトのスケッチ帳</title>
 <style>
 :root{color-scheme:light;background:#fbf7ef;color:#403747;font:16px/1.65 system-ui,sans-serif}
 body{margin:0}main{max-width:960px;margin:auto;padding:48px 20px 80px}
@@ -15,12 +15,13 @@ article img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:con
 article div{padding:14px 16px 17px}h2{margin:2px 0 4px;font-size:1.15rem}
 small{color:#655a68}a{color:#624173}
 </style></head><body><main>
-<header><h1>グラフトのギャラリー 🌱</h1><p>バーチャル錬金術師シアキと、人工精霊グラフトの絵日記。</p></header>
+<header><h1>グラフトのスケッチ帳 🌱</h1><p>配信の一幕も、レイドのお礼も。人工精霊グラフトが見たものを描き留めるスケッチ帳。</p></header>
 <nav class="tabs" aria-label="絵の種類">
 <button type="button" data-kind="all" aria-pressed="true">すべて</button>
 <button type="button" data-kind="live" aria-pressed="false">配信中のスケッチ</button>
 <button type="button" data-kind="recap" aria-pressed="false">配信後の観察日誌</button>
 <button type="button" data-kind="daily" aria-pressed="false">日常のスケッチ</button>
+<button type="button" data-kind="raid" aria-pressed="false">レイドのお礼</button>
 </nav><p id="note" role="status">読み込み中…</p><section id="entries" aria-label="イラスト一覧"></section></main>
 <script>
 'use strict';
@@ -28,7 +29,7 @@ const list=document.querySelector('#entries'), note=document.querySelector('#not
 const buttons=[...document.querySelectorAll('button[data-kind]')];
 let data=[],filter='all';
 const el=(tag,text)=>Object.assign(document.createElement(tag),{textContent:text||''});
-const safe=e=>e&&['live','recap','daily'].includes(e.kind)&&typeof e.image==='string'&&/^obs\/images\/[a-z0-9][a-z0-9_-]{0,90}\.(webp|png|jpe?g)$/.test(e.image)&&typeof e.date==='string'&&/^\d{4}-\d{2}-\d{2}$/.test(e.date);
+const safe=e=>e&&['live','recap','daily','raid'].includes(e.kind)&&typeof e.image==='string'&&/^obs\/images\/[a-z0-9][a-z0-9_-]{0,90}\.(webp|png|jpe?g)$/.test(e.image)&&typeof e.date==='string'&&/^\d{4}-\d{2}-\d{2}$/.test(e.date);
 function render(){
   const shown=data.filter(e=>filter==='all'||e.kind===filter);
   note.textContent=shown.length?'':'まだこの種類の絵はありません。';
@@ -36,7 +37,7 @@ function render(){
     const article=el('article'), info=el('div'), img=el('img'), anchor=el('a');
     img.src=e.image;img.alt=e.alt||e.title||'シアキのイラスト';img.loading='lazy';img.width=900;img.height=600;
     anchor.href=e.image;anchor.append(img);article.append(anchor);
-    info.append(el('small', e.date+' · '+(e.kind==='live'?'配信中のスケッチ':e.kind==='recap'?'配信後の観察日誌':'日常のスケッチ')),el('h2',e.title),el('p',e.caption));
+    info.append(el('small', e.date+' · '+(e.kind==='live'?'配信中のスケッチ':e.kind==='recap'?'配信後の観察日誌':e.kind==='raid'?'レイドのお礼':'日常のスケッチ')),el('h2',e.title),el('p',e.caption));
     if(typeof e.vod==='string'&&/^https:\/\/www\.twitch\.tv\/videos\/\d+(\?t=\d+h\d+m\d+s)?$/.test(e.vod)){
       const vod=el('a','元の配信を見る');vod.href=e.vod;info.append(vod);
     }

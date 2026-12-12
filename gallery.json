@@ -64,5 +64,32 @@
     "alt": "青い焚き火のそばで、カードと双葉飾りの計量スプーンを見つめるシアキ",
     "image": "obs/images/recap-2956173145.png",
     "vod": "https://www.twitch.tv/videos/2956173145?t=1h45m13s"
+  },
+  {
+    "key": "raid-naafi-2955426048",
+    "kind": "raid",
+    "date": "2026-12-12",
+    "title": "左ジャンプの一コマ",
+    "caption": "武器屋のナーフィーさんへ。『カルネージハート』、左ジャンプのチップで考え込んでいたところ。",
+    "alt": "青いチップを手に考え込むナーフィーさんと、机の上の小さなロボット",
+    "image": "obs/images/raid-naafi-2955426048.png"
+  },
+  {
+    "key": "raid-ikachan-2955484310",
+    "kind": "raid",
+    "date": "2026-12-12",
+    "title": "イカちゃんのMODお披露目",
+    "caption": "イカちゃんへ。大きなハンマーを担いで、スレスパの世界へ。",
+    "alt": "紫の大きなハンマーを担いで、扉から笑顔で現れるイカちゃん",
+    "image": "obs/images/raid-ikachan-2955484310.png"
+  },
+  {
+    "key": "raid-oasashimi-2955405058",
+    "kind": "raid",
+    "date": "2026-12-12",
+    "title": "トラッパーのラスボス戦",
+    "caption": "おさしみちゃんへ。ラスボスを前に、トラッパーの手札から一枚。",
+    "alt": "カードを構えるおさしみちゃんと、奥に待ち構えるラスボス",
+    "image": "obs/images/raid-oasashimi-2955405058.png"
   }
 ]
