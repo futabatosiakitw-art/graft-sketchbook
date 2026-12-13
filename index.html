@@ -41,6 +41,10 @@ function render(){
     if(typeof e.vod==='string'&&/^https:\/\/www\.twitch\.tv\/videos\/\d+(\?t=\d+h\d+m\d+s)?$/.test(e.vod)){
       const vod=el('a','元の配信を見る');vod.href=e.vod;info.append(vod);
     }
+    if(typeof e.x==='string'&&/^https:\/\/x\.com\/graft_diary\/status\/\d+$/.test(e.x)){
+      const post=el('a','Xの投稿を見る');post.href=e.x;info.append(post);
+    }
+    if(typeof e.key==='string'&&/^[a-z0-9-]+$/.test(e.key))article.id=e.key;
     article.append(info);return article;
   }));
 }
