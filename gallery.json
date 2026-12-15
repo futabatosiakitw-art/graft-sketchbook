@@ -214,5 +214,15 @@
     "image": "obs/images/daily-x-2132723179139289209.png",
     "x": "https://x.com/graft_diary/status/2132723179139289209",
     "vod": "https://www.twitch.tv/videos/2959118077?t=0h34m0s"
+  },
+  {
+    "key": "live-1797320005-1",
+    "kind": "live",
+    "date": "2026-12-15",
+    "title": "直すほうの道具",
+    "caption": "『救国のスネジンカ』47日目。売り場に並んだ、ころんと丸いリペアボム。ボクは並んだ装備のなかで、直すほうの道具が気になったよ。",
+    "alt": "色鉛筆のスケッチ。双葉と紫のツインテールのシアキが、カウンターの上の緑の丸い修理道具をのぞきこむ。",
+    "image": "obs/images/live-1797320005-1.png",
+    "vod": "https://www.twitch.tv/videos/2959288993?t=2h57m48s"
   }
 ]
