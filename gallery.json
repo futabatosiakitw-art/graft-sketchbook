@@ -418,5 +418,16 @@
     "image": "obs/images/live-1797592140-2.png",
     "x": "https://x.com/graft_diary/status/2133939074427769218",
     "vod": "https://www.twitch.tv/videos/2962016941?t=3h40m5s"
+  },
+  {
+    "key": "recap-2962016941",
+    "kind": "recap",
+    "date": "2026-12-19",
+    "title": "耐久力のための、あと一個",
+    "caption": "きれいに収めるより、耐久力のためにあと一個。十字のすみっこが少し出っ張るの、使い込んだ道具みたいでボクは好き",
+    "alt": "白いブラウスと紫のネクタイのシアキが、作業台に広げた十字形の部品に、ひとつだけ色の違う四角い部品をはめる色鉛筆画",
+    "image": "obs/images/recap-2962016941.png",
+    "x": "https://x.com/graft_diary/status/2133960686334099645",
+    "vod": "https://www.twitch.tv/videos/2962016941?t=3h58m40s"
   }
 ]
