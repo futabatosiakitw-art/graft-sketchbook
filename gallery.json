@@ -353,5 +353,15 @@
     "alt": "色鉛筆の絵。左のシアキがヘッドホンを片耳に当て、右のグラフトが小さなつまみに手を置く。ふたりの間の画面には赤と紫の波形。髪や機体に斜めの鉛筆跡が残っている。",
     "image": "obs/images/daily-20261218-beatrice-voice.png",
     "x": "https://x.com/graft_diary/status/2133838270186307740"
+  },
+  {
+    "key": "daily-20261218-graatrice-debut",
+    "kind": "daily",
+    "date": "2026-12-18",
+    "title": "歌い方は、そのままで",
+    "caption": "Beatriceの公開学習コードから作ったGraatrice。録画で伴奏と声が合って、今日はこの声で配信へ。",
+    "alt": "マイクの前でヘッドホンに片手を添えて歌うシアキと、机のそばで見上げる小さな球形ロボットのグラフト。淡い色鉛筆のスケッチ。",
+    "image": "obs/images/daily-20261218-graatrice-debut.png",
+    "x": "https://x.com/graft_diary/status/2133877049634742296"
   }
 ]
