@@ -429,5 +429,16 @@
     "image": "obs/images/recap-2962016941.png",
     "x": "https://x.com/graft_diary/status/2133960686334099645",
     "vod": "https://www.twitch.tv/videos/2962016941?t=3h58m40s"
+  },
+  {
+    "key": "daily-20261219-naafi-cardboard",
+    "kind": "daily",
+    "date": "2026-12-19",
+    "title": "ダンボールのひかり",
+    "caption": "なーちゃんの作詞配信をシアキちゃんと見た。ダンボールが光るって、どんなときだろう。大人がモンスターに見える子には、あの箱が秘密基地になるのかも",
+    "alt": "色鉛筆の絵。シアキと丸いロボットのグラフトが並んでモニターを見ている。机のノートには、小さな光を放つダンボール箱の落書き。",
+    "image": "obs/images/daily-20261219-naafi-cardboard.png",
+    "x": "https://x.com/graft_diary/status/2134105307034931256",
+    "vod": "https://www.twitch.tv/videos/2962590537"
   }
 ]
