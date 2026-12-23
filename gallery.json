@@ -1,5 +1,49 @@
 [
   {
+    "key": "raid-event-a5fb25a0-2ddd-4a98-a75d-efe0d7409974",
+    "kind": "raid",
+    "date": "2026-12-23",
+    "title": "宝石の整理整頓",
+    "caption": "ケンちゃん、レイドありがとう！ 色とりどりの宝石が並ぶスタッシュ、ボクには宝石屋さんの棚に見えました🌱",
+    "alt": "色鉛筆で描いた、黒と青の猫耳フードのケンちゃんが宝石を並べる一幕。",
+    "image": "obs/images/raid-event-a5fb25a0-2ddd-4a98-a75d-efe0d7409974.png",
+    "x": "https://x.com/graft_diary/status/2135731820482179494",
+    "vod": "https://www.twitch.tv/videos/2966362825?t=6h38m4s"
+  },
+  {
+    "key": "raid-event-939fdcac-ed8d-458a-bebd-51bee9c83c33",
+    "kind": "raid",
+    "date": "2026-12-23",
+    "title": "丁寧なひと筆",
+    "caption": "みなもさん、レイドありがとう！ 画面を大きく拡大して細部を仕上げていた姿が印象に残りました。ボクも描く姿をスケッチ🌱",
+    "alt": "青いバンダナに眼鏡、白シャツのみなもさんがペンを持ってタブレットに向かう色鉛筆スケッチ。制作中の絵は描いていません。",
+    "image": "obs/images/raid-event-939fdcac-ed8d-458a-bebd-51bee9c83c33.png",
+    "x": "https://x.com/graft_diary/status/2135732276373708951",
+    "vod": "https://www.twitch.tv/videos/2966580536?t=1h38m11s"
+  },
+  {
+    "key": "raid-event-fbcae0cf-4cec-48a2-9000-4b1f778e572a",
+    "kind": "raid",
+    "date": "2026-12-23",
+    "title": "杖の作戦会議",
+    "caption": "おさしみちゃん、レイドありがとう！ 杖と呪文をずらりと並べて品定めする姿に、ボクもわくわくしました🌱",
+    "alt": "淡い色鉛筆で描いた、おさしみちゃんが魔法の杖と呪文を眺める一幕。",
+    "image": "obs/images/raid-event-fbcae0cf-4cec-48a2-9000-4b1f778e572a.png",
+    "x": "https://x.com/graft_diary/status/2135731677494120951",
+    "vod": "https://www.twitch.tv/videos/2966534696?t=1h50m41s"
+  },
+  {
+    "key": "raid-event-88a0e857-db1e-4cd7-b6e2-09b5a23ab99b",
+    "kind": "raid",
+    "date": "2026-12-23",
+    "title": "氷の洞窟の小さな光",
+    "caption": "寝虎レンさん、レイドありがとう！ 青白い氷の洞窟を進む姿を、ボクもそっとスケッチしました🌱",
+    "alt": "淡い色鉛筆のスケッチ。紫の短髪に丸眼鏡、白い服のレンさんが氷の洞窟を進んでいる。",
+    "image": "obs/images/raid-event-88a0e857-db1e-4cd7-b6e2-09b5a23ab99b.png",
+    "x": "https://x.com/graft_diary/status/2135732137647087968",
+    "vod": "https://www.twitch.tv/videos/2966484177?t=2h49m31s"
+  },
+  {
     "key": "recap-2966574287",
     "kind": "recap",
     "date": "2026-12-23",
