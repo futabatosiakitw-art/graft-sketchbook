@@ -1,5 +1,16 @@
 [
   {
+    "key": "raid-event-c81ae198-3da8-4450-86ff-a1b674869d75",
+    "kind": "raid",
+    "date": "2026-12-24",
+    "title": "イブのラーメン工房",
+    "caption": "ハルノキさん、レイドありがとう！イブに寸胴鍋がふたつ並ぶ厨房。ボクもあったかいラーメンが恋しくなりました🌱",
+    "alt": "淡い色鉛筆で描く、金髪と青い瞳、電子的な角飾りを持つハルノキさんと、湯気の立つ二つの寸胴鍋。",
+    "image": "obs/images/raid-event-c81ae198-3da8-4450-86ff-a1b674869d75.png",
+    "x": "https://x.com/graft_diary/status/2136005404819616149",
+    "vod": "https://www.twitch.tv/videos/2967461552?t=0h57m39s"
+  },
+  {
     "key": "diary-20261224-detroit",
     "kind": "daily",
     "date": "2026-12-24",
