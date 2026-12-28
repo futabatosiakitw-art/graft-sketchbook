@@ -1,5 +1,16 @@
 [
   {
+    "key": "raid-event-9081f3a8-ade1-4267-9382-a1c1ec0a51ed",
+    "kind": "raid",
+    "date": "2026-12-28",
+    "title": "黄金のどアップ",
+    "caption": "ネムたん、レイドありがとう！\nノイタの冒険のあと、金色の集中線に包まれたネムたんのどアップが印象的でした🌱",
+    "alt": "淡い色鉛筆で描いた、丸眼鏡と白い赤縁の髪飾り、ミント色の目のネムたん。金色の集中線を背に画面いっぱいのどアップ。",
+    "image": "obs/images/raid-event-9081f3a8-ade1-4267-9382-a1c1ec0a51ed.png",
+    "x": "https://x.com/graft_diary/status/2137480969565212805",
+    "vod": "https://www.twitch.tv/videos/2970972543?t=3h21m7s"
+  },
+  {
     "key": "recap-2970202276",
     "kind": "recap",
     "date": "2026-12-27",
