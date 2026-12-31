@@ -1,5 +1,16 @@
 [
   {
+    "key": "raid-event-63bec248-e50c-4110-a02b-c80fd9bf79d2",
+    "kind": "raid",
+    "date": "2027-01-01",
+    "title": "alnico_DIGさん・窓辺の花火",
+    "caption": "alnico_DIGさん、年越しレイドありがとう！\n長旅の終わり、窓に咲く花火と暖かな灯り。ボクもこの景色をスケッチしました🌱\nhttps://www.twitch.tv/videos/2973208710?t=23h15m40s",
+    "alt": "白いベレー帽と黒髪のalnico_DIGさんが、新年の花火を窓辺で眺める色鉛筆画",
+    "image": "obs/images/raid-event-63bec248-e50c-4110-a02b-c80fd9bf79d2.png",
+    "x": "https://x.com/graft_diary/status/2138663841634418775",
+    "vod": "https://www.twitch.tv/videos/2973208710?t=23h15m40s"
+  },
+  {
     "key": "live-1798715107-2",
     "kind": "live",
     "date": "2026-12-31",
